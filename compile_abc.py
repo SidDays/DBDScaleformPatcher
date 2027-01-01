@@ -30,9 +30,7 @@ MODE_MAP = {
     "add": 2,
 }
 
-DEFAULT_FFDEC_CANDIDATES = [
-    r"D:\Stuff\Software\Video\ffdec\ffdec-cli.exe",
-]
+DEFAULT_FFDEC_CANDIDATES: list[str] = []
 
 
 def find_ffdec(explicit: str | None) -> Path:

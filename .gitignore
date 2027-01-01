@@ -1,0 +1,29 @@
+# Visual Studio / MSVC build artifacts
+.vs/
+*.suo
+*.user
+*.obj
+*.pdb
+*.iobj
+*.ipdb
+*.lib
+*.exp
+*.dll
+*.exe
+*.asi
+*.log
+x64/
+obj/
+build/
+out/
+Releases/
+DBDCusto.*/
+
+# Local SDK copy (not tracked)
+CppSDK/
+
+# Python / OS
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
